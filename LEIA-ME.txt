@@ -1,0 +1,19 @@
+GUIA ANKI — AGENTE MUNICIPAL DE TRÂNSITO DE ITAITINGA
+
+COMO ABRIR
+1. Extraia o arquivo ZIP para uma pasta do computador.
+2. Não mova os arquivos para fora dessa pasta.
+3. Dê dois cliques em ABRIR_GUIA.bat.
+
+COMO LER AS CORES
+VERDE — ESTUDAR INTEIRO: abra esse deck no Anki e estude tudo o que estiver dentro dele.
+CINZA — NÃO ESTUDAR: não há card selecionado para estudo nesse deck.
+
+Clique na setinha ao lado de um deck para abrir os subdecks. Use a busca para localizar um nome.
+
+ATENÇÃO SOBRE O EDITAL
+Os quatro arquivos do Anki enviados contêm decks de Direito Administrativo, Direito Constitucional, Direito Penal e Direito Processual Penal.
+O edital também cobra Legislação de Trânsito (CTB e CONTRAN), Língua Portuguesa, Conhecimentos Gerais de Itaitinga, Raciocínio Lógico-Matemático, Informática e Ética Profissional. Não encontrei decks próprios desses assuntos nos quatro arquivos enviados. Estude-os por outro material.
+O edital oficial está incluído neste pacote como EDITAL_03_2026.pdf.
+
+O guia funciona offline e não altera, cria, apaga, renomeia nem separa decks ou cards do Anki.

@@ -1,0 +1,53 @@
+RELATÓRIO DE CONFERÊNCIA — GUIA ANKI ITAITINGA
+
+FONTES CONFERIDAS
+- Edital oficial da Prefeitura Municipal de Itaitinga, Edital nº 03/2026, de 24/12/2026 (56 páginas). O conteúdo programático do Anexo II está nas páginas impressas 28 a 30, com o conteúdo de Agente Municipal de Trânsito nas páginas impressas 29 e 30.
+- Quatro APKGs originais enviados nesta conversa.
+- Auditoria individual e CSV de IDs selecionados do pacote de auditoria anterior.
+
+CONFERÊNCIA DOS APKGs
+- Direito Administrativo: 374 cards.
+- Direito Constitucional: 535 cards.
+- Direito Penal: 416 cards.
+- Direito Processual Penal: 225 cards.
+- Total: 1.550 cards; 1.550 IDs únicos.
+- Os 1.550 IDs dos APKGs correspondem exatamente aos 1.550 IDs únicos da auditoria individual: nenhum ID ausente ou extra.
+- Os caminhos de deck dos cards nos APKGs coincidem literalmente com os caminhos da auditoria individual.
+- A hierarquia nos dados do guia corresponde aos nomes e caminhos dos decks encontrados nos APKGs (259 caminhos distintos entre os quatro arquivos; os caminhos-pai repetidos entre exportações são preservados por matéria).
+
+CONFERÊNCIA DA SELEÇÃO
+- Auditoria individual: 1.550 cards únicos.
+- Classificação: A=329; B=240; C=980; D=1.
+- Seleção A+B: 569 IDs únicos.
+- Seleção por matéria: Direito Administrativo=121; Direito Constitucional=150; Direito Penal=241; Direito Processual Penal=57.
+- Os 569 IDs selecionados existem nos APKGs e na auditoria individual.
+
+REGRA VISUAL APLICADA
+- ESTUDAR INTEIRO: o deck contém pelo menos um card A ou B em seu próprio caminho ou em algum subdeck descendente. A orientação é estudar o deck inteiro no Anki, conforme solicitado pelo usuário.
+- NÃO ESTUDAR: não existe card A ou B no deck nem em seus descendentes.
+- A tela não exibe classificações individuais, IDs, avisos técnicos nem categorias adicionais.
+
+OBSERVAÇÃO IMPORTANTE SOBRE A REGRA DE ESTUDAR O DECK INTEIRO
+- O ID 1797683248350 está classificado como D na auditoria anterior e pertence a um subdeck que contém 21 cards A+B. Como o usuário pediu para estudar o subdeck inteiro sempre que houver ao menos um card selecionado, esse subdeck aparece como ESTUDAR INTEIRO. Portanto, o card D será estudado junto com os demais cards desse subdeck. O guia não o separa nem altera o Anki.
+
+CONTEÚDO DO EDITAL SEM DECK PRÓPRIO IDENTIFICADO NOS APKGs ENVIADOS
+- Legislação de Trânsito (CTB e resoluções do CONTRAN).
+- Língua Portuguesa.
+- Conhecimentos Gerais do Município de Itaitinga.
+- Raciocínio Lógico-Matemático.
+- Informática.
+- Ética Profissional (não foi localizado subdeck próprio com esse nome).
+Esses itens foram indicados separadamente e não foram classificados como “NÃO ESTUDAR”. É necessário estudá-los por outra fonte.
+
+TESTES EXECUTADOS
+- Conferência de IDs, contagens e caminhos: aprovada.
+- Sintaxe JavaScript: aprovada com Node.js.
+- Sintaxe JavaScript (`node --check`): aprovada.
+- Estrutura HTML: analisada sem IDs duplicados; o link local para o PDF existe.
+- A tentativa de teste visual/interativo em Chromium foi bloqueada pelo ambiente (`ERR_BLOCKED_BY_ADMINISTRATOR`) tanto para `file://` quanto para `localhost`; portanto, esse teste de navegador não foi concluído.
+- Não foram encontrados CDNs, fontes remotas ou dependências externas no HTML/CSS/JavaScript; os recursos do guia são locais.
+
+LIMITES
+- Nenhum APKG foi alterado.
+- Nenhuma reauditoria do mérito dos cards foi realizada. A seleção A+B da auditoria foi mantida.
+- O guia é um mapa de navegação; não cria decks filtrados nem modifica o Anki.

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7f9">
+  <meta name="description" content="Mapa visual dos decks do Anki para o concurso de Agente Municipal de Trânsito de Itaitinga.">
+  <title>Meu mapa do Anki — Itaitinga</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="data.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="logo" aria-hidden="true">A</div>
+    <div class="brand">
+      <strong>MEU MAPA DO ANKI</strong>
+      <span>Agente Municipal de Trânsito • Itaitinga</span>
+    </div>
+    <span class="offline">Funciona offline</span>
+  </header>
+
+  <main class="page">
+    <section class="intro">
+      <h1>O que estudar?</h1>
+      <p>Encontre a matéria e siga a cor de cada deck.</p>
+      <div class="legend">
+        <div class="legend-item"><span class="mark study">✓</span><strong>ESTUDAR INTEIRO</strong></div>
+        <div class="legend-item"><span class="mark skip">—</span><strong>NÃO ESTUDAR</strong></div>
+      </div>
+      <p class="rule"><b>Verde:</b> estude o deck completo no Anki. <b>Cinza:</b> não estude esse deck.</p>
+      <p class="hint">Clique na setinha para abrir os subdecks.</p>
+    </section>
+
+    <section class="tools" aria-label="Ferramentas da árvore">
+      <label class="search"><span aria-hidden="true">⌕</span><input id="treeSearch" type="search" placeholder="Procurar matéria ou deck..." autocomplete="off"></label>
+      <button id="expandAll" type="button">Abrir tudo</button>
+      <button id="collapseAll" type="button">Fechar tudo</button>
+    </section>
+
+    <section id="treeRoot" class="subjects" aria-live="polite">
+      <p class="loading">Carregando matérias...</p>
+    </section>
+
+    <section class="outside-anki" aria-labelledby="outside-title">
+      <h2 id="outside-title">Atenção: o edital cobra outros assuntos</h2>
+      <p>Não encontrei decks próprios desses assuntos nos quatro arquivos do Anki que você enviou:</p>
+      <p class="outside-list">Legislação de Trânsito (CTB e CONTRAN) · Língua Portuguesa · Conhecimentos Gerais de Itaitinga · Raciocínio Lógico-Matemático · Informática · Ética Profissional.</p>
+      <p>Esses assuntos precisam ser estudados por outro material.</p>
+      <a href="EDITAL_03_2026.pdf" target="_blank" rel="noopener">Abrir o edital oficial completo (PDF)</a>
+    </section>
+
+    <footer class="footer">Este guia é apenas um espelho do Anki. Ele não altera nem separa cards. Estude nos decks originais.</footer>
+  </main>
+</body>
+</html>
